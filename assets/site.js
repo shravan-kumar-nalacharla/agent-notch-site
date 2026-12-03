@@ -13,6 +13,7 @@
   document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => {
     head.classList.remove('open');
     menu?.setAttribute('aria-expanded', 'false');
+    menu?.setAttribute('aria-label', 'Open menu');
   }));
 
   // The preview uses the same interaction language as the island: one tab at a
@@ -110,7 +111,7 @@
           : 'Open the release checksums';
       }
       const download = document.getElementById('downloadCurrent');
-      if (download && asset?.browser_download_url) download.href = asset.browser_download_url;
+      if (download && /^\d+\.\d+\.\d+$/.test(version) && asset) download.href = `https://github.com/${repo}/releases/download/v${version}/${asset.name}`;
     } catch {}
   }
   releaseInfo();

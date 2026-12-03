@@ -2,22 +2,24 @@
 <html lang="en" data-type="software">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-o2LBdvgSBjSvD+GzJCVM5B2UMGqvFIdIDWflozRHleA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Agent Notch release notes and update catalog — Huygen Studios</title>
-<meta name="description" content="Every Agent Notch Windows release, what changed, and how the automatic update path works. Current version 0.18.0 from Huygen Studios.">
+<title>What’s new in Wingmon — Huygen Studios</title>
+<meta name="description" content="See what’s new in the current version of Wingmon for Windows.">
 <meta name="page-type" content="software">
 <meta name="site-kind" content="software">
 <link rel="canonical" href="https://shravan-kumar-nalacharla.github.io/agent-notch-site/releases.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Huygen Studios">
-<meta property="og:title" content="Agent Notch release notes and update catalog">
-<meta property="og:description" content="Every Agent Notch Windows release, what changed, and how automatic updates work.">
+<meta property="og:title" content="What’s new in Wingmon">
+<meta property="og:description" content="See what’s new in the current version of Wingmon for Windows.">
 <meta property="og:url" content="https://shravan-kumar-nalacharla.github.io/agent-notch-site/releases.html">
-<meta property="og:image" content="https://shravan-kumar-nalacharla.github.io/agent-notch-site/assets/og.png">
+<meta property="og:image" content="https://shravan-kumar-nalacharla.github.io/agent-notch-site/assets/wingmon-og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Agent Notch release notes">
-<meta name="twitter:description" content="Every Agent Notch Windows release and the update path.">
-<meta name="twitter:image" content="https://shravan-kumar-nalacharla.github.io/agent-notch-site/assets/og.png">
+<meta name="twitter:title" content="What’s new in Wingmon">
+<meta name="twitter:description" content="See what’s new in the current version of Wingmon for Windows.">
+<meta name="twitter:image" content="https://shravan-kumar-nalacharla.github.io/agent-notch-site/assets/wingmon-og.png">
 <meta name="theme-color" content="#07090b">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-256.png">
@@ -27,8 +29,8 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Agent Notch", "item": "https://shravan-kumar-nalacharla.github.io/agent-notch-site/" },
-    { "@type": "ListItem", "position": 2, "name": "Release notes", "item": "https://shravan-kumar-nalacharla.github.io/agent-notch-site/releases.html" }
+    { "@type": "ListItem", "position": 1, "name": "Wingmon", "item": "https://shravan-kumar-nalacharla.github.io/agent-notch-site/" },
+    { "@type": "ListItem", "position": 2, "name": "What’s new", "item": "https://shravan-kumar-nalacharla.github.io/agent-notch-site/releases.html" }
   ]
 }
 </script>
@@ -37,7 +39,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" id="siteHead">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Agent Notch home"><span class="brand-mark" aria-hidden="true">N</span><span>Agent Notch<small>by Huygen Studios</small></span></a>
+    <a class="brand" href="./" aria-label="Wingmon home"><span class="brand-mark" aria-hidden="true">W</span><span>Wingmon<small>by Huygen Studios</small></span></a>
     <nav class="nav" aria-label="Main">
       <a href="./#features">What it does</a>
       <a href="privacy.html">Privacy</a>
@@ -51,264 +53,35 @@
 
 <main id="main">
   <section class="releases-hero">
-    <div class="wrap">
-      <span class="eyebrow">Update catalog</span>
-      <h1>Everything that changed,<br>in one place.</h1>
-      <p>Agent Notch ships from a public release-only channel. The app checks it shortly after startup, every six hours and on demand. This page is the human-readable history: current notes, previous builds and the update path.</p>
+    <div class="wrap current-release">
+      <h1>What’s new</h1>
+      <h2>Version 0.41.0</h2>
+      <ul>
+        <li>The app and Windows shortcuts now use the Wingmon name.</li>
+        <li>Cloud automation and screen sharing require opt-in.</li>
+        <li>Your settings, notes, and history carry over when you update.</li>
+      </ul>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases/latest/download/Agent-Notch-Setup.exe">Download current release</a>
-        <a class="btn btn-ghost" href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases">Raw GitHub releases</a>
+        <a class="btn btn-primary" href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases/latest/download/Agent-Notch-Setup.exe">Download for Windows</a>
       </div>
     </div>
   </section>
-
-  <div class="wrap release-layout">
-    <aside class="release-aside" aria-label="Release index">
-      <h3>Versions</h3>
-      <a href="#v0320">0.32.0 · current</a>
-      <a href="#v0310">0.31.0</a>
-      <a href="#v0290">0.29.0</a>
-      <a href="#v0280">0.28.0</a>
-      <a href="#v0270">0.27.0</a>
-      <a href="#v0260">0.26.0</a>
-      <a href="#v0250">0.25.0</a>
-      <a href="#v0240">0.24.0</a>
-      <a href="#v0230">0.23.0</a>
-      <a href="#v0220">0.22.0</a>
-      <a href="#v0210">0.21.0</a>
-      <a href="#v0202">0.20.2</a>
-      <a href="#v0201">0.20.1</a>
-      <a href="#v0200">0.20.0</a>
-      <a href="#v0190">0.19.0</a>
-      <a href="#v0180">0.18.0</a>
-      <a href="#v0179">0.17.9</a>
-      <a href="#v0178">0.17.8</a>
-      <a href="#v0177">0.17.7</a>
-      <a href="#v0172">0.17.2</a>
-      <a href="#v0171">0.17.1</a>
-      <a href="#update-path">Update path</a>
-    </aside>
-    <div class="release-body">
-      <p class="lede">Release notes in the app live under <strong>Settings → About → What’s new</strong>. The same history is published here so you can read it before installing, or check what a friend is running.</p>
-      <div class="timeline">
-        <article id="v0320">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.32.0 — Unified mini video editor</h2>
-          <ul><li>Playhead seeks/drags anywhere; In/Out use pointer capture.</li><li>Independent Loop Selection and Focus Selection.</li><li>Trim + crop + speed + mute/volume rendered in one FFmpeg pass.</li></ul>
-        </article>
-        <article id="v0310">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.31.0 — Detached File Studio</h2>
-          <ul><li>Dropping a file opens a separate Windows window, not the notch.</li><li>Real image crop/resize, video trim/crop/mute/speed/snapshot, PDF preview/rotate/save.</li><li>Multi-file queue, remove controls and persisted bounds.</li></ul>
-          <div class="release-note"><strong>Verified:</strong> 64×64 image crop, 2s video trim, 640×360 video crop, mute/no-audio, 2× speed, 1920×1080 snapshot, PDF render/rotate/duplicate.</div>
-        </article>
-        <article id="v0280">
-          <div class="when">09 November 2026 <span class="tag">Previous</span></div>
-          <h2>0.28.0 — Mute and snapshot</h2>
-          <ul><li>Remove audio from video/audio.</li><li>Save a JPG frame from video.</li></ul>
-        </article>
-        <article id="v0270">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.27.0 — Remove metadata</h2>
-          <ul><li>Strip metadata from images, PDFs, video and audio.</li><li>Original files are never overwritten.</li></ul>
-        </article>
-        <article id="v0260">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.26.0 — Archives and subtitles</h2>
-          <ul>
-            <li>Extract ZIP/TAR/GZ/TGZ archives safely into a chosen folder.</li>
-            <li>Convert SRT ↔ VTT subtitles locally.</li>
-            <li>PDF merge/split/rotate and images-to-PDF remain.</li>
-          </ul>
-        </article>
-        <article id="v0250">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.25.0 — PDF merge, split and rotate</h2>
-          <ul>
-            <li>Inspect PDF page count.</li>
-            <li>Merge multiple PDFs; split every page; rotate 90°/180°/270°.</li>
-            <li>Combine PNG/JPEG images into a PDF.</li>
-            <li>All local through pdf-lib; originals are never overwritten.</li>
-          </ul>
-          <div class="release-note"><strong>Next:</strong> archive, QR, metadata, annotation, collage, subtitle and web tools.</div>
-        </article>
-        <article id="v0240">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.24.0 — Blobatar and drop on the notch</h2>
-          <ul>
-            <li>The real Blobatar library replaces the custom blob; ten shapes, fourteen expressions, hue and seed.</li>
-            <li>Drop an image, video, audio file or document on the notch to open File actions with it loaded.</li>
-            <li>Header paperclip and Home Files button make the feature visible.</li>
-            <li>Full Nashi and Blobatar repositories are vendored with licenses and commits.</li>
-          </ul>
-          <div class="release-note"><strong>Still in progress:</strong> Nashi's PDF/archive/QR/metadata/annotation/web tools are copied for reference but not all ported yet.</div>
-        </article>
-        <article id="v0230">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.23.0 — Local Whisper option</h2>
-          <ul>
-            <li>Choose Local Whisper base.en when the openai-whisper CLI and model are installed.</li>
-            <li>No API key and no cloud-audio consent; audio stays on the PC.</li>
-            <li>Groq remains the default; Local (Windows) remains available.</li>
-            <li>The model is not bundled; the cached base.en model is about 145 MB.</li>
-          </ul>
-          <div class="release-note"><strong>Verified:</strong> packaged 0.23.0 transcribed a WAV as “Hello Agent Notch, this is a whisper test.” with no cloud consent.</div>
-        </article>
-        <article id="v0220">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.22.0 — Documents to PDF</h2>
-          <ul>
-            <li>DOCX, DOC, ODT, RTF, TXT, PPTX, XLSX and CSV convert to a new PDF.</li>
-            <li>Uses installed LibreOffice; no LibreOffice binary is bundled.</li>
-            <li>The original is never overwritten.</li>
-            <li>Groq remains the default; Local (Windows, offline) remains optional.</li>
-          </ul>
-          <div class="release-note"><strong>Verified:</strong> a generated DOCX produced a valid 35,717-byte PDF in the packaged app.</div>
-        </article>
-        <article id="v0210">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.21.0 — Trim video and audio</h2>
-          <ul>
-            <li>File actions accepts video and audio as well as images.</li>
-            <li>When FFmpeg is installed, inspect duration/resolution and trim to a new MP4 or MP3.</li>
-            <li>No FFmpeg binary is bundled, so the installer stays under 1 GB; if it is missing, the page says so.</li>
-            <li>Groq remains the default; Local (Windows, offline) remains optional.</li>
-          </ul>
-          <div class="release-note"><strong>Verified:</strong> a 1920×1080 MP4 was inspected and a 2-second clip was produced through the packaged app.</div>
-        </article>
-        <article id="v0202">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.20.2 — Rotate and flip images</h2>
-          <ul>
-            <li>Rotate 90°, 180° or 270°, or flip horizontally, before conversion or resize.</li>
-            <li>All transforms run locally; the original is never overwritten.</li>
-            <li>Groq remains the default; Local (Windows, offline) remains optional.</li>
-          </ul>
-        </article>
-        <article id="v0201">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.20.1 — Square crop, Groq still default</h2>
-          <p>Small follow-up to 0.20.0.</p>
-          <ul>
-            <li>File actions can center-crop to a square before converting or resizing.</li>
-            <li>Groq remains the default assistant and transcription provider.</li>
-            <li>Local (Windows, offline) remains an explicit alternative with no key or cloud consent.</li>
-          </ul>
-        </article>
-        <article id="v0200">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.20.0 — Local speech, no API key</h2>
-          <p>Dictation and recorded voice can now use the speech recognizer already installed in Windows.</p>
-          <ul>
-            <li>Choose <strong>Local (Windows, offline)</strong> for Dictation &amp; recorded voice.</li>
-            <li>No provider key and no cloud-audio consent; audio stays on the PC.</li>
-            <li>Cloud providers remain the default and are unchanged.</li>
-            <li>Quality and language support depend on the installed Windows speech pack; this is not a Whisper model.</li>
-          </ul>
-          <div class="release-note"><strong>Still optional:</strong> Handy-style Whisper/Parakeet packs are not bundled. Their models are far larger than the installer headroom.</div>
-        </article>
-        <article id="v0190">
-          <div class="when">09 November 2026 <span class="tag">Current</span></div>
-          <h2>0.19.0 — Keys leave, lyrics hold still, agent face</h2>
-          <p>Fixes the post-0.18.0 regressions and starts the file and agent-face work.</p>
-          <ul>
-            <li>Uninstall removes provider keys, integration secrets and the local agent token even when notes and history are kept.</li>
-            <li>Lyrics render only the current and previous full lines; the current line no longer restarts for every word.</li>
-            <li>Appearance gains a deterministic blob companion with five shapes, hue, five expressions, preview and click reaction.</li>
-            <li>File actions: drop or choose an image, inspect it, convert PNG/JPEG and resize to a new file. The original is never overwritten.</li>
-            <li>The PRD covers optional FFmpeg/LibreOffice packs, Handy-style offline speech and the Rune/Astryx evaluation.</li>
-          </ul>
-          <div class="release-note"><strong>Not in this build:</strong> offline Whisper/Parakeet models, video/audio/document conversion and the full crop/trim editor. Those need optional packs so the installer stays under 1 GB.</div>
-        </article>
-        <article id="v0180">
-          <div class="when">09 November 2026 <span class="tag old">Previous</span></div>
-          <h2>0.18.0 — Clearer lyrics, a quieter chat, a notch that leaves</h2>
-          <p>This release fixes the three visible problems in the island and adds the release-note experience.</p>
-          <ul>
-            <li>Lyrics show only the current line and the line before it. The current line is larger and bold; the previous line is smaller and faded. A third clipped row is gone.</li>
-            <li>The chat no longer opens with “Ask a question” or an empty-state paragraph. The conversation and composer get the space.</li>
-            <li>The island closes after the pointer leaves, unless it is pinned or voice, capture, a task or a manual terminal session is active.</li>
-            <li>Settings → About includes What’s new, and this public update catalog is linked from the app and the website.</li>
-          </ul>
-          <div class="release-note"><strong>Install:</strong> this is the current direct download. Existing 0.17.1 installations need one manual 0.18.0 install because 0.17.1 has no updater. Builds 0.17.2 through 0.17.7 may not install automatically; install 0.18.0 manually if you are on one of them.</div>
-        </article>
-
-        <article id="v0179">
-          <div class="when">09 November 2026 <span class="tag old">Verified updater</span></div>
-          <h2>0.17.9 — Automatic updates are live</h2>
-          <ul>
-            <li>Checks 15 seconds after startup, every six hours and from Settings.</li>
-            <li>Downloads in the background, then offers Restart now or Later.</li>
-            <li>Installs only after the app exits, through a WMI-created helper that survives the app process job.</li>
-            <li>Stops voice, agents, capture and the browser, closes the native helper, checkpoints SQLite and preserves the local profile.</li>
-            <li>Verified installed 0.17.8 → 0.17.9: discovery, download, silent install, relaunch and profile marker.</li>
-          </ul>
-        </article>
-
-        <article id="v0178">
-          <div class="when">08 November 2026 <span class="tag old">Bootstrap</span></div>
-          <h2>0.17.8 — Installer hand-off hardening</h2>
-          <ul>
-            <li>Created the install helper through Windows Management Instrumentation so it survives the app process ending.</li>
-            <li>Checkpointed and closed widgets, timers, capture, voice, agents, the managed browser, the native helper and SQLite before shutdown.</li>
-          </ul>
-        </article>
-
-        <article id="v0177">
-          <div class="when">08 November 2026 <span class="tag old">Bootstrap</span></div>
-          <h2>0.17.7 — Verified update test build</h2>
-          <ul>
-            <li>Exercised the installed 0.17.6 → 0.17.7 path.</li>
-            <li>Kept the updater and data-preservation behavior unchanged.</li>
-          </ul>
-        </article>
-
-        <article id="v0172">
-          <div class="when">08 November 2026 <span class="tag old">Bootstrap</span></div>
-          <h2>0.17.2 — First updater-enabled build</h2>
-          <ul>
-            <li>Added electron-updater 6.8.11 with the existing NSIS installer.</li>
-            <li>Added Settings and tray update status, Restart now / Later and a six-hour check.</li>
-            <li>Fixed the release artifact name so the installer filename matches the URL inside latest.yml.</li>
-          </ul>
-        </article>
-
-        <article id="v0171">
-          <div class="when">08 November 2026 <span class="tag old">Historical</span></div>
-          <h2>0.17.1 — Player, settings and interruption fixes</h2>
-          <ul>
-            <li>Settings focuses on first load; music got a full-width seek bar, output waveform and system-volume slider.</li>
-            <li>Synchronized lyrics show the current line and the preceding line; future lines stay hidden.</li>
-            <li>Voice stop/hide/quit control and prefetched speech segments.</li>
-            <li>No updater. This is the build that needs a one-time manual install of 0.18.0.</li>
-          </ul>
-        </article>
-      </div>
-
-      <section id="update-path" style="margin-top:52px">
-        <h2 style="font-size:clamp(28px,3vw,38px)">The update path</h2>
-        <p class="lede" style="margin-top:14px">The app reads <code>latest.yml</code> from the latest non-prerelease GitHub release. The installer is downloaded and verified, then a helper waits for the app to exit before running the NSIS package. A version tag is never overwritten; a bad release is fixed with a higher version.</p>
-        <div class="release-note"><strong>0.17.1 → 0.18.0:</strong> manual install once. <strong>0.18.0 → future:</strong> automatic. The public channel is <a href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases">agent-notch-releases</a>.</div>
-        <div class="hero-actions"><a class="btn btn-primary" href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases/latest/download/Agent-Notch-Setup.exe">Download 0.18.0</a><a class="btn btn-ghost" href="./#install">Install guide</a></div>
-      </section>
-    </div>
-  </div>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">N</span><span>Agent Notch<small>by Huygen Studios</small></span></a>
-        <p>A voice and screen assistant for Windows. Built by Huygen Studios. Source is private; release binaries and update metadata are public.</p>
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">W</span><span>Wingmon<small>by Huygen Studios</small></span></a>
+        <p>A voice and screen assistant for Windows.</p>
       </div>
       <div class="foot-links">
-        <div class="foot-col"><h4>Product</h4><a href="./#features">What it does</a><a href="./#install">Install</a><a href="releases.html">Release catalog</a></div>
-        <div class="foot-col"><h4>Trust</h4><a href="privacy.html">Privacy</a><a href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases/latest/download/SHA256SUMS.txt">Checksums</a><a href="https://github.com/shravan-kumar-nalacharla/agent-notch-releases/releases">GitHub releases</a></div>
-        <div class="foot-col"><h4>Studio</h4><a href="https://github.com/shravan-kumar-nalacharla">Huygen Studios on GitHub</a><a href="https://github.com/shravan-kumar-nalacharla/agent-notch-site/issues">Contact Huygen Studios</a></div>
+        <div class="foot-col"><h4>Product</h4><a href="./#features">What it does</a><a href="./#install">Install</a><a href="releases.html">What’s new</a></div>
+        <div class="foot-col"><h4>Trust</h4><a href="privacy.html">Privacy</a></div>
+        <div class="foot-col"><h4>Studio</h4><a href="https://www.huygenstudios.com/">Huygen Studios</a></div>
       </div>
     </div>
-    <div class="foot-bottom"><span>© 2026 Huygen Studios. Agent Notch is a product of Huygen Studios.</span><span><a href="releases.html">Release notes</a> · <a href="./#install">Install guide</a></span></div>
+    <div class="foot-bottom"><span>© 2026 Huygen Studios. Wingmon is a product of Huygen Studios.</span><span><a href="releases.html">Release notes</a> · <a href="./#install">Install guide</a></span></div>
   </div>
 </footer>
 <script src="assets/site.js" defer></script>

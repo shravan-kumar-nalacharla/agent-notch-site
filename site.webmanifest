@@ -1,6 +1,6 @@
-﻿{
-  "name": "Agent Notch for Windows",
-  "short_name": "Agent Notch",
+{
+  "name": "Wingmon for Windows",
+  "short_name": "Wingmon",
   "description": "A voice and screen assistant for Windows by Huygen Studios.",
   "start_url": "./",
   "display": "standalone",
